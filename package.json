@@ -17,10 +17,10 @@
     "redux-thunk": "^2.3.0"
   },
   "scripts": {
-    "start": "concurrently \"npm run server\" \"react-scripts start\"",
+    "start": "node init && concurrently \"npm run server\" \"react-scripts start\"",
     "server": "nodemon server/app",
     "wdio": "wdio",
-    "build": "react-scripts build",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "test:coverage": "npm run test -- --coverage",
     "format": "prettier --write \"**/*.+(js|json|css)\"",
@@ -50,7 +50,7 @@
     "enzyme-to-json": "^3.3.4",
     "fetch-mock": "^7.2.5",
     "firebase-tools": "^6.2.2",
-    "node-sass": "^4.10.0",
+    "node-sass": "^7.0.0",
     "nodemon": "^1.18.6",
     "prop-types": "^15.6.2",
     "react-test-renderer": "^16.6.3",
